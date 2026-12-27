@@ -27,19 +27,19 @@ const AdminPostSummary: React.FC<Props> = (props) => {
   return (
     <div className="border border-slate-400 p-3">
       <div className="flex justify-between">
-        <div className="mr-3 shrink-0">
-          <Image
-            src={post.coverImageURL}
-            alt="Example Image"
-            width={100}
-            height={100}
-            preload
-            className="hidden size-25 object-cover sm:block"
-          />
-        </div>
-        <div className="min-w-0 flex-1">
-          {dayjs(post.createdAt).format(dtFmt)}
-          <Link href={`/admin/posts/${post.id}`}>
+        <Link href={`/admin/posts/${post.id}`} className="flex justify-between">
+          <div className="mr-3 shrink-0">
+            <Image
+              src={post.coverImageURL}
+              alt="Example Image"
+              width={100}
+              height={100}
+              preload
+              className="hidden size-25 object-cover sm:block"
+            />
+          </div>
+          <div className="min-w-0 flex-1">
+            {dayjs(post.createdAt).format(dtFmt)}
             <div className="mb-1 text-lg font-semibold">{post.title}</div>
             <div
               style={{
@@ -50,8 +50,8 @@ const AdminPostSummary: React.FC<Props> = (props) => {
               }}
               dangerouslySetInnerHTML={{ __html: safeHTML }}
             />
-          </Link>
-        </div>
+          </div>
+        </Link>
         <div className="flex shrink-0 flex-col items-end space-y-0.5">
           {post.categories
             .slice(0, expanded ? undefined : categoryMax)

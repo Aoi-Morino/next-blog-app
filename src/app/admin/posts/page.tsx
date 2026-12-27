@@ -70,7 +70,7 @@ const Page: React.FC = () => {
 
       <div className="mb-4 flex justify-end">
         <Link
-          href="/admin/categories/new"
+          href="/admin/posts/new"
           className="rounded-md bg-indigo-500 px-4 py-1 font-bold text-white hover:bg-indigo-600"
         >
           投稿記事を新規作成
