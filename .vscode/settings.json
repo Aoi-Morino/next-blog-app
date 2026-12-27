@@ -7,5 +7,12 @@
     "source.fixAll.eslint": "explicit"
   },
   "css.lint.unknownAtRules": "ignore",
-  "cSpell.words": ["MICROCMS", "Stylesheet", "turbopack", "Yakumo"]
+  "cSpell.words": [
+    "MICROCMS",
+    "Stylesheet",
+    "supabase",
+    "turbopack",
+    "vercel",
+    "Yakumo"
+  ]
 }

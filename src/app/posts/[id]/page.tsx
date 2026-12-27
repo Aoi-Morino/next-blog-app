@@ -33,6 +33,8 @@ const Page: React.FC = () => {
         });
         if (response.ok) {
           console.log("ウェブAPIからデータを取得しました");
+        } else {
+          throw new Error("記事の取得に失敗しました");
         }
         const data = await response.json();
         console.log("取得した記事データ:", data);
@@ -43,7 +45,6 @@ const Page: React.FC = () => {
           e instanceof Error ? e.message : "予期せぬエラーが発生しました",
         );
       }
-      // dummyPosts から id に一致する投稿を取得してセット
       setIsLoading(false);
     };
     fetchPosts();
